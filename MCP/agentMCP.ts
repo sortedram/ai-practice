@@ -6,6 +6,18 @@ const weatherTools = new MCPToolset({
   serverParams: { command: 'npx', args: ['tsx', 'mcp-server.ts'] },
 });
 
+/**
+ * const weatherTools = new MCPToolset({
+  type: 'StreamableHTTPConnectionParams',
+  url: 'https://your-server.com/mcp',
+  transportOptions: {
+    requestInit: {
+      headers: { Authorization: `Bearer ${process.env.MCP_TOKEN}` },
+    },
+  },
+});
+ * 
+ */
 
 export const rootAgent = new LlmAgent({
   name: 'mcpagent',

@@ -1,0 +1,15 @@
+{
+  "name": "test.com",
+  "version": "1.0.0",
+  "description": "1. have few text files with lot of content 2. convert these text files into vector embeddings and store in database 3. implement simantic similary search",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
